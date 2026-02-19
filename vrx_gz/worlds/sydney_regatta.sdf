@@ -346,6 +346,12 @@
       <uri>https://fuel.gazebosim.org/1.0/openrobotics/models/sydney_regatta</uri>
     </include>
 
+    <!-- Bathymetry for the multibeam sonar -->
+    <include>
+      <pose>-500 0 -60.0 0 0 0 </pose>
+      <uri>https://fuel.gazebosim.org/1.0/hmoyen/models/Santorini Scaled</uri>
+    </include>
+
     <include>
       <name>Coast Waves</name>
       <pose>0 0 0 0 0 0</pose>
